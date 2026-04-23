@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ravi Chandru H C | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="bg-circle one"></div>
+    <div class="bg-circle two">
+    </div>
+
+    <!-- Canvas animated background -->
+    <canvas id="bgCanvas" aria-hidden="true"></canvas>
+
+
+    <!-- Floating particles for background animation -->
+    <div class="particle" style="left: 10%; animation-delay: 0s;"></div>
+    <div class="particle" style="left: 20%; animation-delay: 1s;"></div>
+    <div class="particle" style="left: 30%; animation-delay: 2s;"></div>
+    <div class="particle" style="left: 40%; animation-delay: 3s;"></div>
+    <div class="particle" style="left: 50%; animation-delay: 4s;"></div>
+    <div class="particle" style="left: 60%; animation-delay: 5s;"></div>
+    <div class="particle" style="left: 70%; animation-delay: 6s;"></div>
+    <div class="particle" style="left: 80%; animation-delay: 7s;"></div>
+    <div class="particle" style="left: 90%; animation-delay: 8s;"></div>
+
+    <nav>
+        <div style="display:flex;gap:1rem;align-items:center">
+            <div class="logo">Ravi<span>Chandru H C</span></div>
+        </div>
+        <div style="display:flex;gap:1rem;align-items:center">
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button id="themeToggle" class="theme-toggle" aria-label="Toggle colorful accents"><i
+                    class="fas fa-sparkles"></i></button>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <div class="image-wrapper">
+                <img src="WhatsApp Image 2026-02-09 at 10.05.54 PM.jpeg" alt="Ravi Chandru H C">
+            </div>
+            <h1>Hi, I'm <span>Ravi Chandru H C</span></h1>
+            <p class="typewriter">Embedded Systems Engineer | Learning Linux Device Drivers & Firmware Development l
+                RTOS</p>
+            <p class="hero-role">Working at Kaynes Technology, Mysore as an NPD (New Product Development) Engineer.</p>
+            <div class="hero-contact">
+                <span><i class="fas fa-map-marker-alt"></i> Mysore, Karnataka</span>
+                <span style="margin-left:1.5rem;"><i class="fas fa-phone"></i> 8747815717</span>
+            </div>
+            <div class="hero-skills" style="margin: 1rem 0 0.5rem 0; font-size:1.1rem; color:#a259f7; font-weight:500;">
+                <span>Embedded Systems Engineer</span> &bull; <span>Designer</span>
+            </div>
+            <div class="hero-tech-skills"
+                style="margin: 0.2rem 0 1rem 0; font-size:1rem; color:#ffffff; font-weight:400;">
+                <strong>Technical Skills:</strong> Embedded Systems Engineer,Embedded C,MySQL, Excel, Firmware
+                Development, Python, CSS, HTML
+            </div>
+            <a href="#projects" class="cta-button">View My Work </a>
+        </div>
+    </header>
+
+    <!-- SVG wave divider -->
+    <div class="wave-divider" aria-hidden="true">
+        <svg viewBox="0 0 1440 80" preserveAspectRatio="none" width="100%" height="80"
+            xmlns="http://www.w3.org/2000/svg">
+            <path d="M0,32 C120,80 360,0 720,32 C1080,64 1320,16 1440,48 L1440,80 L0,80 Z"
+                fill="rgba(255,255,255,0.03)"></path>
+        </svg>
+    </div>
+
+    <section id="about" class="container animate-on-scroll">
+        <div class="glass-card">
+            <h2>About Me</h2>
+            <p>I bridge the gap between <strong>backend systems</strong> and <strong>intuitive design</strong>. With a
+                foundation in Embedded Systems, I turn complex data into visual stories.</p>
+            <div class="skills-chips">
+                <span>Python</span> <span>Embedded Systems</span> <span>Embedded C</span> <span>Firmware
+                    Development</span> <span>MySQL</span>
+            </div>
+        </div>
+    </section>
+    <section id="skills" class="container animate-on-scroll">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills-bars">
+            <div class="skill-bar">
+                <span class="skill-label">Embedded Systems</span>
+                <div class="bar">
+                    <div class="bar-fill" style="width: 95%"></div>
+                </div>
+            </div>
+            <div class="skill-bar">
+                <span class="skill-label">Embedded C</span>
+                <div class="bar">
+                    <div class="bar-fill" style="width: 85%"></div>
+                </div>
+            </div>
+            <div class="skill-bar">
+                <span class="skill-label">Python</span>
+                <div class="bar">
+                    <div class="bar-fill" style="width: 90%"></div>
+                </div>
+            </div>
+            <div class="skill-bar">
+                <span class="skill-label">Firmware Development</span>
+                <div class="bar">
+                    <div class="bar-fill" style="width: 80%"></div>
+                </div>
+            </div>
+            <div class="skill-bar">
+                <span class="skill-label">IoT</span>
+                <div class="bar">
+                    <div class="bar-fill" style="width: 75%"></div>
+                </div>
+            </div>
+            <div class="skill-bar">
+                <span class="skill-label">Java</span>
+                <div class="bar">
+                    <div class="bar-fill" style="width: 70%"></div>
+                </div>
+            </div>
+            <div class="skill-bar">
+                <span class="skill-label">Canva</span>
+                <div class="bar">
+                    <div class="bar-fill" style="width: 65%"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="container animate-on-scroll">
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="project-skills-wrapper">
+            <div class="filters" role="tablist" aria-label="Project filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="embedded">Embedded</button>
+                <button class="filter-btn" data-filter="iot">IoT</button>
+                <button class="filter-btn" data-filter="robotic">Robotic</button>
+            </div>
+            <div class="project-grid">
+                <div class="project-card" data-tags="embedded,iot">
+                    <i class="fas fa-desktop"></i>
+                    <h3>IoT-Based Agriculture Monitoring and Control System</h3>
+                    <p>Designed a real-time soil moisture monitoring system with automated water pump control to
+                        maintain optimal crop conditions.</p>
+                    <div class="tags"><span>Embedded C</span><span>C++</span></div>
+                </div>
+                <div class="project-card" data-tags="embedded,robotic">
+                    <i class="fas fa-robot"></i>
+                    <h3>Smart agriculture robotic</h3>
+                    <p>Developed an IoT-enabled smart farming system with automated irrigation, weed-cutting robotics,
+                        and real-time remote monitoring.</p>
+                    <div class="tags"><span>Embedded C</span><span>Robotic</span><span>C++</span></div>
+                </div>
+            </div>
+
+
+            <section id="achievements" class="container animate-on-scroll">
+                <div class="achievement-banner">
+                    <i class="fas fa-trophy"></i>
+                    <div>
+                        <h3>State Level Winner</h3>
+                        <p>1ST PLACE CRICKET</p>
+                    </div>
+                </div>
+                <div class="achievement-banner">
+                    <i class="fas fa-medal"></i>
+                    <div>
+                        <h3>Edunet</h3>
+                        <p>Successfully completed my internship at Edunet, gaining hands-on experience in Python and
+                            Artificial Intelligence</p>
+                    </div>
+                </div>
+            </section>
+
+            <footer id="contact">
+                <p>Let's build something amazing.</p>
+                <div class="social-links">
+                    <a href="https://github.com/Ravichandrugowda" target="_blank" rel="noopener"><i
+                            class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/ravi-chandru-h-c-51057b255/" target="_blank" rel="noopener"><i
+                            class="fab fa-linkedin"></i></a>
+                    <a href="mailto:ravichandru4803@gmail.com"><i class="fas fa-envelope"></i></a>
+                </div>
+            </footer>
+
+            <script>
+                document.addEventListener('DOMContentLoaded', function () {
+                    // Typewriter effect
+                    const typewriter = document.querySelector('.typewriter');
+                    if (typewriter) {
+                        const text = typewriter.textContent;
+                        typewriter.textContent = '';
+                        let i = 0;
+                        function type() {
+                            if (i < text.length) {
+                                typewriter.textContent += text.charAt(i);
+                                i++;
+                                setTimeout(type, 100);
+                            }
+                        }
+                        type();
+                    }
+
+                    // Smooth scrolling
+                    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                        anchor.addEventListener('click', function (e) {
+                            e.preventDefault();
+                            const target = document.querySelector(this.getAttribute('href'));
+                            if (target) {
+                                target.scrollIntoView({
+                                    behavior: 'smooth'
+                                });
+                            }
+                        });
+                    });
+
+                    // Animate skill bars
+                    const bars = document.querySelectorAll('.bar-fill');
+                    bars.forEach((bar, index) => {
+                        const width = bar.style.width;
+                        bar.style.width = '0';
+                        setTimeout(() => {
+                            bar.style.transition = 'width 2s ease-out';
+                            bar.style.width = width;
+                        }, 500 + index * 200);
+                    });
+
+                    // Scroll animations
+                    const observerOptions = {
+                        threshold: 0.1,
+                        rootMargin: '0px 0px -50px 0px'
+                    };
+
+                    const observer = new IntersectionObserver((entries) => {
+                        entries.forEach((entry, index) => {
+                            if (entry.isIntersecting) {
+                                setTimeout(() => {
+                                    entry.target.classList.add('animate');
+                                }, index * 200); // Stagger animation
+                            }
+                        });
+                    }, observerOptions);
+
+                    document.querySelectorAll('.animate-on-scroll').forEach(el => {
+                        observer.observe(el);
+                    });
+
+                    // Filters
+                    const filterBtns = document.querySelectorAll('.filter-btn');
+                    const projectCards = document.querySelectorAll('.project-card');
+                    filterBtns.forEach(btn => {
+                        btn.addEventListener('click', () => {
+                            filterBtns.forEach(b => b.classList.remove('active'));
+                            btn.classList.add('active');
+                            const filter = btn.dataset.filter;
+                            projectCards.forEach(card => {
+                                const tags = (card.dataset.tags || '').split(',').map(t => t.trim());
+                                if (filter === 'all' || tags.includes(filter)) {
+                                    card.style.display = '';
+                                } else {
+                                    card.style.display = 'none';
+                                }
+                            });
+                        });
+                    });
+
+                    // Modal
+                    const modalBackdrop = document.createElement('div');
+                    modalBackdrop.className = 'modal-backdrop';
+                    modalBackdrop.id = 'modalBackdrop';
+                    modalBackdrop.innerHTML = `
+                        <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+                            <button class="close" aria-label="Close">&times;</button>
+                            <h3 id="modalTitle" class="modal-title"></h3>
+                            <div class="modal-body"></div>
+                            <div class="modal-tags"></div>
+                        </div>`;
+                    document.body.appendChild(modalBackdrop);
+
+                    const modal = modalBackdrop.querySelector('.modal');
+                    const modalTitle = modal.querySelector('.modal-title');
+                    const modalBody = modal.querySelector('.modal-body');
+                    const modalTags = modal.querySelector('.modal-tags');
+                    const modalClose = modal.querySelector('.close');
+
+                    function openModal(card) {
+                        modalTitle.textContent = card.querySelector('h3').textContent;
+                        modalBody.textContent = card.querySelector('p').textContent;
+                        modalTags.innerHTML = card.querySelector('.tags').innerHTML;
+                        modalBackdrop.classList.add('open');
+                        modalBackdrop.style.display = 'flex';
+                        modal.focus();
+                    }
+
+                    function closeModal() {
+                        modalBackdrop.classList.remove('open');
+                        // allow animation to finish then hide
+                        setTimeout(() => { modalBackdrop.style.display = 'none'; }, 300);
+                    }
+
+                    // stagger project card entrance
+                    projectCards.forEach((card, idx) => {
+                        card.style.opacity = '0';
+                        setTimeout(() => { card.classList.add('animate'); card.style.opacity = ''; }, idx * 140);
+                    });
+
+                    projectCards.forEach(card => {
+                        card.style.cursor = 'pointer';
+                        card.addEventListener('click', () => openModal(card));
+                    });
+
+                    modalClose.addEventListener('click', closeModal);
+                    modalBackdrop.addEventListener('click', (e) => { if (e.target === modalBackdrop) closeModal(); });
+                    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
+
+                    // Theme toggle
+                    const themeToggle = document.getElementById('themeToggle');
+                    if (themeToggle) {
+                        themeToggle.addEventListener('click', () => {
+                            document.body.classList.toggle('colorful');
+                        });
+                    }
+                });
+            </script>
+
+</body>
+
+</html>
+
+<!-- Canvas particle background script -->
+<script>
+    ; (function () {
+        const canvas = document.getElementById('bgCanvas');
+        if (!canvas) return;
+        const ctx = canvas.getContext('2d');
+        let DPR = window.devicePixelRatio || 1;
+        let width = 0; let height = 0; let particles = [];
+
+        function resize() {
+            DPR = window.devicePixelRatio || 1;
+            width = canvas.clientWidth; height = canvas.clientHeight;
+            canvas.width = Math.floor(width * DPR);
+            canvas.height = Math.floor(height * DPR);
+            ctx.scale(DPR, DPR);
+            initParticles();
+        }
+
+        function rand(min, max) { return Math.random() * (max - min) + min }
+
+        function initParticles() {
+            particles = [];
+            const count = Math.max(40, Math.floor(width / 18));
+            for (let i = 0; i < count; i++) {
+                particles.push({
+                    x: Math.random() * width,
+                    y: Math.random() * height,
+                    size: rand(1.6, 6.5),
+                    speed: rand(0.2, 1.2),
+                    drift: rand(-0.4, 0.4),
+                    hue: rand(265, 290),
+                    alpha: rand(0.06, 0.28),
+                    phase: rand(0, Math.PI * 2)
+                });
+            }
+        }
+
+        function draw() {
+            ctx.clearRect(0, 0, width, height);
+            // soft radial glow behind
+            for (let p of particles) {
+                p.y -= p.speed;
+                p.x += p.drift + Math.sin((performance.now() * 0.0006) + p.phase) * 0.25;
+                if (p.y < -20) { p.y = height + 10; p.x = Math.random() * width; }
+                // draw blurred circle
+                const g = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, p.size * 6);
+                const color = `hsla(${Math.floor(p.hue)},85%,65%,${p.alpha})`;
+                g.addColorStop(0, color);
+                g.addColorStop(0.25, color.replace(/,\s*[^,]+\)$/, ',0.14)'));
+                g.addColorStop(1, 'rgba(0,0,0,0)');
+                ctx.fillStyle = g;
+                ctx.beginPath(); ctx.arc(p.x, p.y, p.size * 3, 0, Math.PI * 2); ctx.fill();
+            }
+            requestAnimationFrame(draw);
+        }
+
+        window.addEventListener('resize', () => { cancelAnimationFrame(); resize(); });
+        // init
+        resize();
+        requestAnimationFrame(draw);
+    })();
+</script>
+<script>
+    // Parallax background circles and card tilt
+    document.addEventListener('DOMContentLoaded', () => {
+        const circles = document.querySelectorAll('.bg-circle');
+        // gentle mouse parallax
+        window.addEventListener('mousemove', (e) => {
+            const cx = window.innerWidth / 2; const cy = window.innerHeight / 2;
+            circles.forEach((c, i) => {
+                const speed = 0.02 + i * 0.01;
+                const x = (e.clientX - cx) * speed;
+                const y = (e.clientY - cy) * speed;
+                c.style.transform = `translate(${x}px, ${y}px)`;
+            });
+        });
+
+        // 3D tilt for project cards
+        const cards = document.querySelectorAll('.project-card');
+        cards.forEach(card => {
+            card.addEventListener('mousemove', (ev) => {
+                const r = card.getBoundingClientRect();
+                const px = (ev.clientX - r.left) / r.width;
+                const py = (ev.clientY - r.top) / r.height;
+                const rx = (py - 0.5) * 12; // rotateX
+                const ry = (px - 0.5) * -12; // rotateY
+                card.style.transform = `perspective(700px) translateZ(0) rotateX(${rx}deg) rotateY(${ry}deg) translateY(-8px)`;
+            });
+            card.addEventListener('mouseleave', () => { card.style.transform = ''; });
+        });
+    });
+</script>
